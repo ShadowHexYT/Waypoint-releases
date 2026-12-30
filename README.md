@@ -8,9 +8,19 @@ On Windows x64, open **Apps > Waypoint** in FrozenKingdom or OneStop. You can al
 
 **Settings > Check for updates** checks for newer versions. The Windows app verifies updates with Waypoint’s public signing key.
 
+## Get started
+
+**Quick setup** appears once on each device, including when you update from an earlier version. Enter a name, home airport, currency, and distance unit if you like. **Show me around** saves your choices and highlights the controls. **Skip setup** leaves your current defaults alone. You can reopen setup or replay the tour from **Getting started**.
+
+On Windows, **My trips** opens first. Choose **Open itinerary** to return to your selected trip, pick another trip from the list, or use **Plan a trip** or **Join a trip**. The checklist tracks your first trip, stop, and visit. Once complete, it stays available under **Getting started**.
+
+- **Itinerary**, **Calendar**, **Discover**, and **Travel Mode** are always in the sidebar.
+- **Trip tools** holds **Flights & stays**, **Trip budget**, **Trip organizer**, and **Travelers**.
+- **Memories** holds **My journal**, **Places visited**, and **Scrapbook**.
+
 ## Try Las Vegas
 
-Open **Vegas simulator > Start the simulator** from the sidebar or **My trips**. Begin at 12:40 PM on Saturday, March 13, 2027. In **Travel Mode**, choose **I’m here** to record a test visit, then add a photo. Select the gold simulator clock to run late, jump ahead, or reset. Test changes, check-ins, and pictures stay in memory. Exit to discard them. Real location, account connections, reminders, and exports are disabled for the simulator.
+Open **My trips**, choose the Vegas simulator, and select **Start the simulator**. Begin at 12:40 PM on Saturday, March 13, 2027. In **Travel Mode**, choose **I’m here** to record a test visit, then add a photo. Select the gold simulator clock to run late, jump ahead, or reset. Test changes, check-ins, and pictures stay in memory. Exit to discard them. Real location, account connections, reminders, and exports are disabled for the simulator.
 
 For a sample you can keep, choose **My trips > Save a sample trip**. Saturday puts karting at Grand Prix Plaza, M&M’s Las Vegas, dinner at Best Friend, and the Bellagio fountains on one map. Open a stop for directions, visit details, or its website. The sample times and dollar amounts are illustrative. Karting and tickets to the [Las Vegas Grand Prix](https://www.f1lasvegasgp.com/faqs/) are separate experiences. For race weekend, confirm [the Formula 1 schedule](https://www.formula1.com/en/racing/2027/las-vegas) and your ticketed entrance.
 
