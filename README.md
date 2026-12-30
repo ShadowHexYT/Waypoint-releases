@@ -26,7 +26,15 @@ For a sample you can keep, choose **My trips > Save a sample trip**. Saturday pu
 
 ## Plan a trip
 
-- Choose **Plan a trip**. Look up a town or city to set its time zone and map location. Add dates and describe what you want to do. Choose a draft, review each suggestion, or build the itinerary yourself.
+1. Choose **Plan a trip**. Enter a city such as Seoul and select the right match if several cities share a name. Check the local time zone, enter your arrival and departure dates, and describe what you want to do.
+2. Open **Must-see places** to pick specific stops. You can search the offline guide, search online if enabled, or choose **Add by hand**. Use **More options** for your hotel, daily hours, budget, flights, or a different planning mode.
+3. Choose **Build itinerary**. Review the times, open each day, and remove or restore stops before you choose **Save trip**. On iPhone, **Edit details** returns to your choices. In **Ask me about each stop** mode, choose which suggestions to keep. To start with a blank schedule, choose **I’ll plan it myself**.
+4. To fix an empty trip, open it and choose **Build itinerary**. For a trip with existing stops, use **Edit trip > Fill open time**. Your existing stops keep their times. Unscheduled picks stay in **Discover > Saved ideas**.
+
+Coverage varies by location. The built-in guide works without a connection. When online services are enabled, Waypoint can search for more places near a destination. The planner matches names and interests on your device. A shared trip includes its wish list.
+
+### Follow the itinerary
+
 - Use **Discover** to find places, revisit favorites, or fill open time. Suggestions use your interests, words in your wish list, and saved visits. Check venue hours, accessibility, and reservations with each provider.
 - Open **Adjust route** to compare an order that keeps locked times. Dashed paths and transit times are estimates. You can request street routes for walking and driving or open turn-by-turn directions in Maps.
 - **Calendar** shows scheduled stops and a month of trip days and visits. **Flights & stays** covers flights, hotels, and event tickets. Compare prices if your server has provider access, or use the provider links. Enter estimates or booked costs in **Trip budget**. Totals stay separated by currency. Waypoint does not purchase reservations or collect payment details.
@@ -64,6 +72,10 @@ Your personal visits, ratings, and photos remain separate. **Share** makes a pos
 Offline copies stay on the device after sign-out or leaving a trip. Keep the device account private. Back up important memories before removing an app or clearing its storage.
 
 ## Data sources
+
+The city index adapts [GeoNames](https://www.geonames.org/export/) city names, administrative areas, coordinates, and time zones under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The offline place guide adapts [English Wikivoyage contributors’ listings](https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Waypoint selects, groups, and categorizes named locations, rounds coordinates, and adds planning suggestions. The adapted place guide carries the same CC BY-SA 4.0 license. Open a listing in Discover for its Wikivoyage source and page history.
+
+Seoul’s planning hints draw on the Korea Tourism Organization’s guides to [Gyeongbokgung](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=87740) and [Changdeokgung](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399), plus Seoul’s information about [Bukchon](https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/) and [Starfield Library](https://english.visitseoul.net/museum/Starfield-Library/ENP026558). Check seasonal hours, closures, and access before visiting. The Seoul cover is by [Adam Jang on Unsplash](https://unsplash.com/photos/a-view-of-a-city-at-night-with-mountains-in-the-background-SS6LxGTin6k).
 
 The offline atlas uses [Natural Earth](https://www.naturalearthdata.com/) boundaries. Weather checks send the approximate destination and time zone to [Open-Meteo](https://open-meteo.com/en/docs). Rate lookups send the currency pair to [Frankfurter](https://frankfurter.dev/). Both are optional.
 
