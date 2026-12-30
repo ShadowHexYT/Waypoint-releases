@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "waypoint",
+  "name": "Waypoint",
+  "type": "app",
+  "description": "Plan trips together, compare costs, and remember the places you visit.",
+  "author": "Hunter",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "Waypoint",
+  "category": "Apps"
+}
