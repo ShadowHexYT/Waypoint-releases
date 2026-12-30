@@ -10,5 +10,6 @@
     "/S"
   ],
   "detectName": "Waypoint",
-  "category": "Apps"
+  "category": "Apps",
+  "icon": "icon.png"
 }
