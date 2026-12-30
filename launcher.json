@@ -3,7 +3,7 @@
   "id": "waypoint",
   "name": "Waypoint",
   "type": "app",
-  "description": "Plan trips with friends, follow each stop in Travel Mode, and map your memories in a private scrapbook.",
+  "description": "Plan trips from one home screen, follow each stop in Travel Mode, and keep a private photo journal.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
