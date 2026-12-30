@@ -1,6 +1,6 @@
 # Waypoint
 
-See each day’s stops on a map, find places that fit your schedule, and look back at the places you visited. Waypoint keeps plans and a private photo journal on your device. You can connect a Waypoint server later to plan with friends.
+Tell Waypoint where you’re going and for how long. Start with a daily itinerary, choose the places you like, and get ideas for what to do next. Save private memories along the way. Plans and journal entries live on your device. You can connect a Waypoint server later to plan with friends.
 
 ## Install
 
@@ -28,14 +28,15 @@ For a sample you can keep, choose **My trips > Save a sample trip**. Saturday pu
 
 ## Plan a trip
 
-1. Choose **Plan a trip**. Enter a city such as Seoul and select the right match if several cities share a name. Check the local time zone, enter your dates, and describe what you want to do. Use **Free from on arrival** and **Finish by on departure** for partial days. For a late arrival or early departure, you can leave that travel day open.
-2. Open **Must-see places** to pick specific stops. You can search the offline guide, search online if enabled, or choose **Add by hand**. Use **More options** for your hotel, daily hours, budget, flights, or a different planning mode.
-3. Choose **Build itinerary**. Switch between the stop list and the map. Open a suggested stop to change its time, move it to a different day, swap it, or remove it. **Undo** reverses recent preview changes. Choose **Save trip** when you’re ready. On iPhone, **Edit details** returns to your choices. In **Ask me about each stop** mode, choose which suggestions to keep. To start with a blank schedule, choose **I’ll plan it myself**.
-4. To fix an empty trip, open it and choose **Build itinerary**. For a trip with existing stops, use **Edit trip > Fill open time**. Your existing stops keep their times. Unscheduled picks stay in **Discover > More filters and planning tools > Saved ideas**.
+1. Choose **Plan a trip**. Try “Lisbon for a week with art and seafood” or just enter a destination. Choose a match if several places share a name. Check the trip length and add a start date if you have one. Otherwise the plan starts today in the destination’s time zone.
+2. Choose **Build itinerary**. You can use the entire draft without picking a single place. To personalize it, select a place to keep it in the plan and see related ideas. Select a different pick to change the suggestions. Use **More ideas** to browse or **Find a place** to add a specific stop.
+3. Review the itinerary next to the suggestions. On iPhone, switch between **See itinerary** and **See ideas**. Open **Week** or **All days** to see the whole trip. Pick a day to view the map, move or swap a stop, or **Try another plan for this day**. A new day plan keeps your picks, edits, and existing stops. Use **Undo** to reverse a change. Choose **Save trip** when you’re ready.
+4. Use **Trip details** (**Edit** on iPhone after building) to adjust dates, arrival and departure hours, hotel, budget, or planning mode. You can also choose **Ask me about each stop** or **I’ll plan it myself**.
+5. To fill an empty trip, open it and choose **Build itinerary**. For an existing schedule, use **Edit trip > Fill open time**. Existing stops keep their times. Unscheduled picks stay in **Discover > More filters and planning tools > Saved ideas**.
 
 After an edit, wait for **Draft saved**. If you close the planner, choose **Resume draft** or **Resume edits** in **My trips**. Drafts stay on this device. Saving the trip clears its draft. The trash button beside a draft removes only those unfinished edits. If a companion edited the same trip, check the latest details and rebuild the preview. Your undo history lasts only while the editor is open.
 
-Coverage varies by location. The built-in guide works without a connection. When online services are enabled, Waypoint can search for more places near a destination. The planner matches names and interests on your device. A shared trip includes its wish list.
+Guide coverage varies by destination. If there aren’t enough places to fill the days, Waypoint shows the gaps. With online services enabled, it can look for more nearby places. You can also add your own. The app estimates popularity from travel guides and public interest in a place. Your picks, favorites, and past ratings help rank suggestions on this device. A shared trip includes its saved stops and wish list. Check opening hours, travel times, and reservations before you leave.
 
 ### Follow the itinerary
 
@@ -59,6 +60,8 @@ Use **Packing list > Update for weather** for forecast suggestions, or add your 
 
 ## Keep a photo journal
 
+If you stop for coffee or find a restaurant along the way, choose **Log unplanned stop**. Search for a place or type its name. The time defaults to local trip time. Add a rating from 1 to 10, a note, or photos, then choose **Save memory**. You can change the time under **Edit details**. This private visit leaves your itinerary and your companions’ schedules alone.
+
 Choose **Visited** at a stop or **My journal > Log visit** for anywhere you’ve been. When adding a stop you can open the journal editor immediately afterward. Include a date, optional time, rating, note, and up to 12 photos. Choose one as the cover. On Windows, drop files, paste, or browse. Waypoint keeps resized JPEG copies, so keep your originals.
 
 Manual check-ins are the default. In **Settings > Visits**, you can turn on nearby prompts or automatic check-ins for scheduled places on the selected trip. Location matching happens on the device. In Windows, keep Waypoint open and visible. Review automatic visits in the journal. Closely spaced venues and poor location accuracy can lead to missed or incorrect check-ins.
@@ -67,7 +70,7 @@ Manual check-ins are the default. In **Settings > Visits**, you can turn on near
 
 ## Plan with friends
 
-A server is optional. Use the matching 0.5.0 server and clients to share first-day and last-day hours. Older servers may drop those fields. There is no default hosted account. Open **Travelers** to connect to an HTTPS Waypoint server you trust. Enable sync for a trip and share a one-use invitation that expires after 24 hours. Invited editors can change the itinerary, wish list, shared notes, and costs.
+A server is optional. Use server and client versions 0.5.0 or later to share first-day and last-day hours. Older servers may drop those fields. There is no default hosted account. Open **Travelers** to connect to an HTTPS Waypoint server you trust. Enable sync for a trip and share a one-use invitation that expires after 24 hours. Invited editors can change the itinerary, wish list, shared notes, and costs.
 
 Use the updated server for **Travelers**. Vote on saved places, split a bill equally or enter exact shares, and record a settlement in the same currency. A side plan can replace flexible stops with one activity per traveler per day, with a stop where everyone meets again. Travel Mode and the trip schedule show your personal route.
 
@@ -79,9 +82,15 @@ Offline copies stay on the device after sign-out or leaving a trip. Keep the dev
 
 ## Data sources
 
-The city index adapts [GeoNames](https://www.geonames.org/export/) city names, administrative areas, coordinates, and time zones under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The offline place guide adapts [English Wikivoyage contributors’ listings](https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Waypoint selects, groups, and categorizes named locations, rounds coordinates, and adds planning suggestions. The adapted place guide carries the same CC BY-SA 4.0 license. Open a listing in Discover for its Wikivoyage source and page history.
+The city index adapts [GeoNames](https://www.geonames.org/export/) place names, administrative areas, coordinates, and time zones under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It covers 238,200 cities and towns across 246 country and territory codes. The offline guides add 8,452 searchable destinations, including islands and national parks, and 261,917 named listings. These counts describe the data, and some locations overlap.
 
-Seoul’s planning hints draw on the Korea Tourism Organization’s guides to [Gyeongbokgung](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=87740) and [Changdeokgung](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399), plus Seoul’s information about [Bukchon](https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/) and [Starfield Library](https://english.visitseoul.net/museum/Starfield-Library/ENP026558). Check seasonal hours, closures, and access before visiting. The Seoul cover is by [Adam Jang on Unsplash](https://unsplash.com/photos/a-view-of-a-city-at-night-with-mountains-in-the-background-SS6LxGTin6k).
+The guides adapt [English Wikivoyage contributors’ listings](https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Waypoint selects named locations, rounds coordinates, groups related guides, and extracts categories, themes, and simple weekly hours when available. The adapted guide data carries the same CC BY-SA 4.0 license. Open a Wikivoyage listing in Discover for its source and page history.
+
+Data by Audiala — [audiala.com](https://audiala.com/). Waypoint selects and categorizes 23,210 landmarks from [Audiala Places](https://github.com/audiala/open-data) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), matching them to nearby guide listings where possible. [QRank](https://qrank.toolforge.org/) provides public-domain Wikimedia page-view data. Waypoint groups those counts into ranges to help surface landmarks. These estimates do not measure visitor numbers or live reviews.
+
+Seoul’s planning hints draw on the Korea Tourism Organization’s guides to [Gyeongbokgung](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=87740) and [Changdeokgung](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399), plus Seoul’s information about [Bukchon](https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/) and [Starfield Library](https://english.visitseoul.net/museum/Starfield-Library/ENP026558). Additional suggestions draw on Visit Seoul’s [first-time highlights](https://english.visitseoul.net/mvp/IfyouvisitSeoulforthefirsttime_/43817), [five-day course](https://english.visitseoul.net/mvp/4nights5dayscoursefornovices/ENN034896), and [Viking’s Wharf](https://gajaseoul.com/en/store/vikings_wharf_lotteworldmall). Check seasonal hours, closures, and access before visiting. The Seoul cover is by [Adam Jang on Unsplash](https://unsplash.com/photos/a-view-of-a-city-at-night-with-mountains-in-the-background-SS6LxGTin6k).
+
+Other venue guidance draws on the [Louvre](https://www.louvre.fr/en/visit/hours-admission), [Musée d’Orsay](https://www.musee-orsay.fr/en/visit), [Met Fifth Avenue](https://www.metmuseum.org/plan-your-visit/met-fifth-avenue), [Pergamonmuseum](https://www.smb.museum/en/museums-institutions/pergamonmuseum/plan-your-visit/), [Sydney Opera House](https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour), and [Sydney Harbour Bridge](https://www.sydney.com/destinations/sydney/sydney-city/sydney-harbour/sydney-harbour-bridge).
 
 The offline atlas uses [Natural Earth](https://www.naturalearthdata.com/) boundaries. Weather checks send the approximate destination and time zone to [Open-Meteo](https://open-meteo.com/en/docs). Rate lookups send the currency pair to [Frankfurter](https://frankfurter.dev/). Both are optional.
 
@@ -182,5 +191,242 @@ The following photos are Wikimedia Commons thumbnails. Waypoint displays them cr
 - [India Gate (All India War Memorial).jpg](https://commons.wikimedia.org/wiki/File:India_Gate_%28All_India_War_Memorial%29.jpg) by Quintin Soloviev · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 - [Jackson Square, New Orleans; September 2019.jpg](https://commons.wikimedia.org/wiki/File:Jackson_Square,_New_Orleans;_September_2019.jpg) by Bernard Spragg. NZ · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [Lincoln Memorial east side.JPG](https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG) by Martin Falbisoner · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Palacio de Bellas Artes.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes.jpg) by Carolina López · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [SydneyOpera House.JPG](https://commons.wikimedia.org/wiki/File:SydneyOpera_House.JPG) by Bkamprath · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [National museum of western art05s3200.jpg](https://commons.wikimedia.org/wiki/File:National_museum_of_western_art05s3200.jpg) by 663highland · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Paris July 2011-30.jpg](https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_de_l%27%C3%89toile_in_July_2011.jpg) by Alvesgaspar · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Egyptian Museum 19.JPG](https://commons.wikimedia.org/wiki/File:Egyptian_Museum_19.JPG) by Kristoferb · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Waterfront panorama.jpg](https://commons.wikimedia.org/wiki/File:Waterfront_panorama.jpg) by Damien du Toit · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Palacio Barolo.JPG](https://commons.wikimedia.org/wiki/File:Palacio_Barolo.JPG) by Alienlanus · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Palacio de Gobierno del Perú 2017.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno_del_Per%C3%BA_2017.jpg) by User:Pedro Felipe · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [British Museum from NE 2 (cropped).JPG](https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2_%28cropped%29.JPG) by Ham · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Soldier Field during Chicago Bears home game against the San Francisco 49ers on October 29, 2006.jpg](https://commons.wikimedia.org/wiki/File:Soldier_Field_during_Chicago_Bears_home_game_against_the_San_Francisco_49ers_on_October_29,_2006.jpg) by Photo by Joon Han Contact: onejoon@hotmail.com · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Outside wall Wat Pho.jpg](https://commons.wikimedia.org/wiki/File:Outside_wall_Wat_Pho.jpg) by Emielwiki · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Sacsayhuaman Inca.jpg](https://commons.wikimedia.org/wiki/File:Sacsayhuaman_Inca.jpg) by Leon Petrosyan · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Reykjavik.jpg](https://commons.wikimedia.org/wiki/File:Reykjavik.jpg) by Herve1729 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Sãopedro1.jpg](https://commons.wikimedia.org/wiki/File:S%C3%A3opedro1.jpg) by Ricardo André Frantz (User:Tetraktys) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Sagradafamilia-overview.jpg](https://commons.wikimedia.org/wiki/File:Sagradafamilia-overview.jpg) by Montrealais · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [1502 legte König Manuel I. den Grundstein für das Hieronymus Kloster in Lissabon. 06.jpg](https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg) by Holger Uwe Schmitt · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Southwest corner of Central Park, looking east, NYC.jpg](https://commons.wikimedia.org/wiki/File:Southwest_corner_of_Central_Park,_looking_east,_NYC.jpg) by Ed Yourdon from New York City, USA · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Universal Globe Singapore.jpg](https://commons.wikimedia.org/wiki/File:Universal_Globe_Singapore.jpg) by chinnian · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Madrid - Museo del Prado.jpg](https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_del_Prado.jpg) by Tiia Monto · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Alcatraz - Main Cellhouse (4409210917).jpg](https://commons.wikimedia.org/wiki/File:Alcatraz_-_Main_Cellhouse_%284409210917%29.jpg) by Daniel Ramirez from Honolulu, USA · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Elefantentor Berlin Zoo Nacht.jpg](https://commons.wikimedia.org/wiki/File:Elefantentor_Berlin_Zoo_Nacht.jpg) by Pedelecs by Wikivoyage and Wikipedia · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Dubai skyline 2015 (crop).jpg](https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_%28crop%29.jpg) by Tim.Reckmann · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Rijksmuseum in Amsterdam.jpg](https://commons.wikimedia.org/wiki/File:Rijksmuseum_in_Amsterdam.jpg) by Marco Almbauer · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Casa Loma 2016 (65 of 122) (27655967032).jpg](https://commons.wikimedia.org/wiki/File:Casa_Loma_2016_%2865_of_122%29_%2827655967032%29.jpg) by Xander Ashburn · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [BC Place (Vancouver).jpg](https://commons.wikimedia.org/wiki/File:BC_Place_%28Vancouver%29.jpg) by Quintin Soloviev · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Kyoto-gosho Kenreimon (open).JPG](https://commons.wikimedia.org/wiki/File:Kyoto-gosho_Kenreimon_%28open%29.JPG) by Saigen Jiro · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [Main Entrance of Ocean Park.jpg](https://commons.wikimedia.org/wiki/File:Main_Entrance_of_Ocean_Park.jpg) by Anniewongw · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [India national museum 01.jpg](https://commons.wikimedia.org/wiki/File:India_national_museum_01.jpg) by Miya.m · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Hagia Sophia Mars 2013.jpg](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg) by Arild Vågen · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [The Parthenon in Athens.jpg](https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg) by Steve Swayne · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Palácio de São Cristóvão.jpg](https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_de_S%C3%A3o_Crist%C3%B3v%C3%A3o.jpg) by Halley Pacheco de Oliveira · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [National Gallery of Victoria from Eurkea Tower.jpg](https://commons.wikimedia.org/wiki/File:National_Gallery_of_Victoria_from_Eurkea_Tower.jpg) by Lakeyboy at English Wikipedia · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [A lone giraffe in Nairobi National Park.jpg](https://commons.wikimedia.org/wiki/File:A_lone_giraffe_in_Nairobi_National_Park.jpg) by The original uploader was Mkimemia at English Wikipedia. · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Mosquée de la Koutoubia - marakesh.jpg](https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_la_Koutoubia_-_marakesh.jpg) by Baca12 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Las Vegas 63.jpg](https://commons.wikimedia.org/wiki/File:Las_Vegas_63.jpg) by Lasvegaslover · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Hanoi Train Street (20231225b) (53489076293).jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Train_Street_%2820231225b%29_%2853489076293%29.jpg) by Takeshi Aida from Hong Kong, Hong Kong · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Castillo de Praga, Praga, República Checa, 2022-07-02, DD 209.jpg](https://commons.wikimedia.org/wiki/File:Castillo_de_Praga,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_209.jpg) by Diego Delso · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Schloss Schönbrunn (Schönbrunn Palace) (7815720822).jpg](https://commons.wikimedia.org/wiki/File:Schloss_Sch%C3%B6nbrunn_%28Sch%C3%B6nbrunn_Palace%29_%287815720822%29.jpg) by Miguel Mendez from Malahide, Ireland · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [20190502 Zamek w Budapeszcie 0647 1862 DxO.jpg](https://commons.wikimedia.org/wiki/File:20190502_Zamek_w_Budapeszcie_0647_1862_DxO.jpg) by Jakub Hałun · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Florence Duomo from Michelangelo hill.jpg](https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg) by Petar Milošević · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [(Venice) Doge's Palace facing the sea.jpg](https://commons.wikimedia.org/wiki/File:%28Venice%29_Doge%27s_Palace_facing_the_sea.jpg) by Didier Descouens · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [St Patrick's Cathedral Exterior, Dublin, Ireland - Diliff.jpg](https://commons.wikimedia.org/wiki/File:St_Patrick%27s_Cathedral_Exterior,_Dublin,_Ireland_-_Diliff.jpg) by Diliff · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [台北市艋舺龍山寺.jpg](https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E8%89%8B%E8%88%BA%E9%BE%8D%E5%B1%B1%E5%AF%BA.jpg) by Goranq · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Stan Freberg Walk of fame.jpg](https://commons.wikimedia.org/wiki/File:Stan_Freberg_Walk_of_fame.jpg) by BenSherman · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [USS Constitution fires a 17-gun salute.jpg](https://commons.wikimedia.org/wiki/File:USS_Constitution_fires_a_17-gun_salute.jpg) by (U.S. Navy photo by Seaman Matthew R. Fairchild/Released) 140704-N-OG138-866 · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Suomenlinna.jpg](https://commons.wikimedia.org/wiki/File:Suomenlinna.jpg) by Michal Pise · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [The Pentagon January 2008.jpg](https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg) by David B. Gleason from Chicago, IL · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Museo Soumaya Plaza.jpg](https://commons.wikimedia.org/wiki/File:Museo_Soumaya_Plaza.jpg) by Raystormxc · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Hyde Park Barracks Sydney exterior.jpg](https://commons.wikimedia.org/wiki/File:Hyde_Park_Barracks_Sydney_exterior.jpg) by Sputniktilt · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Yasukuni Jinja 7 032.jpg](https://commons.wikimedia.org/wiki/File:Yasukuni_Jinja_7_032.jpg) by David Monniaux · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Paris Parc des Princes 1.jpg](https://commons.wikimedia.org/wiki/File:Paris_Parc_des_Princes_1.jpg) by Валерий Дед · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Great Sphinx of Giza May 2015.JPG](https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_May_2015.JPG) by MusikAnimal · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Cape Town Bo-Kaap city street.jpg](https://commons.wikimedia.org/wiki/File:Cape_Town_Bo-Kaap_city_street.jpg) by User PZFUN on en.wikipedia · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Cabildo de Buenos Aires 2023.jpg](https://commons.wikimedia.org/wiki/File:Cabildo_de_Buenos_Aires_2023.jpg) by Fernando · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Lima museo larco.jpg](https://commons.wikimedia.org/wiki/File:Lima_museo_larco.jpg) by Velvet · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Westminster Abbey West Door.jpg](https://commons.wikimedia.org/wiki/File:Westminster_Abbey_West_Door.jpg) by Jdforrester · [CC BY 1.0](https://creativecommons.org/licenses/by/1.0)
+- [Chicago Theatre blend.jpg](https://commons.wikimedia.org/wiki/File:Chicago_Theatre_blend.jpg) by Daniel Schwen · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Lumpini Park, Bangkok, Thailand Silom-Sathorn CBD.JPG](https://commons.wikimedia.org/wiki/File:Lumpini_Park,_Bangkok,_Thailand_Silom-Sathorn_CBD.JPG) by Jarcje · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Estadio Inca Garcilaso De la vega.jpg](https://commons.wikimedia.org/wiki/File:Estadio_Inca_Garcilaso_De_la_vega.jpg) by Nta3392 at the English-language Wikipedia · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Altar della Patria September 2015-1.jpg](https://commons.wikimedia.org/wiki/File:Altar_della_Patria_September_2015-1.jpg) by Alvesgaspar · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Camp Nou aerial (cropped).jpg](https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_%28cropped%29.jpg) by Oh-Barcelona.com from Barcelona, Spain · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [LuzLissabon.jpg](https://commons.wikimedia.org/wiki/File:LuzLissabon.jpg) by Massimo Catarinella · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Metropolitan Museum of Art (The Met) - Central Park, NYC.jpg](https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park,_NYC.jpg) by Hugo Schneider · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Wheelockplace.JPG](https://commons.wikimedia.org/wiki/File:Wheelockplace.JPG) by mailer&#95;diablo · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Estadio Santiago Bernabéu Madrid.jpg](https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg) by Zoser · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Pergamonmuseum Front.jpg](https://commons.wikimedia.org/wiki/File:Pergamonmuseum_Front.jpg) by © Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Arc with Flowers - Inside Dubai Miracle Garden.jpg](https://commons.wikimedia.org/wiki/File:Arc_with_Flowers_-_Inside_Dubai_Miracle_Garden.jpg) by Dmg200 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Amsterdam, Vondelpark, at the pond-2.jpg](https://commons.wikimedia.org/wiki/File:Amsterdam,_Vondelpark,_at_the_pond-2.jpg) by Dguendel · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Royal Ontario Museum-Michael Lee-Chin Crystal.jpg](https://commons.wikimedia.org/wiki/File:Royal_Ontario_Museum-Michael_Lee-Chin_Crystal.jpg) by Staka · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Vancouver (BC, Canada), Stanley Park -- 2022 -- 1981.jpg](https://commons.wikimedia.org/wiki/File:Vancouver_%28BC,_Canada%29,_Stanley_Park_--_2022_--_1981.jpg) by Dietmar Rabich · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Umekoji SL museum 002 JPN.jpg](https://commons.wikimedia.org/wiki/File:Umekoji_SL_museum_002_JPN.jpg) by ignis · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Arun Jaitley Stadium during India vs Australia 2019 ODI.jpg](https://commons.wikimedia.org/wiki/File:Arun_Jaitley_Stadium_during_India_vs_Australia_2019_ODI.jpg) by Paramgoel · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Istanbul panorama (16293921746).jpg](https://commons.wikimedia.org/wiki/File:Istanbul_panorama_%2816293921746%29.jpg) by Juraj Patekar · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill.jpg](https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg) by A.Savin · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Teatro Municipal Rio de Janeiro.jpg](https://commons.wikimedia.org/wiki/File:Teatro_Municipal_Rio_de_Janeiro.jpg) by Haakon S. Krohn · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Melbourne Zoo entrance 1a.jpg](https://commons.wikimedia.org/wiki/File:Melbourne_Zoo_entrance_1a.jpg) by Commander Keane · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Nyayo stadium.jpg](https://commons.wikimedia.org/wiki/File:Nyayo_stadium.jpg) by Rotsee2 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Le jardin des majorelle 16.JPG](https://commons.wikimedia.org/wiki/File:Le_jardin_des_majorelle_16.JPG) by Viault · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Hanoi Temple of Literature.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Temple_of_Literature.jpg) by The original uploader was Chuoibk at English Wikipedia. · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Museo Nacional, Praga, República Checa, 2022-07-02, DD 265-267 HDR.jpg](https://commons.wikimedia.org/wiki/File:Museo_Nacional,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_265-267_HDR.jpg) by Diego Delso · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Albertina1.JPG](https://commons.wikimedia.org/wiki/File:Albertina1.JPG) by Hannes Sallmutter · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Peace March for Hungary - 2013.10.23 (70).JPG](https://commons.wikimedia.org/wiki/File:Peace_March_for_Hungary_-_2013.10.23_%2870%29.JPG) by Derzsi Elekes Andor · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Firenze, stadio artemio franchi, campo da gioco, 10,0.jpg](https://commons.wikimedia.org/wiki/File:Firenze,_stadio_artemio_franchi,_campo_da_gioco,_10,0.jpg) by Sailko · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Panorama of Canal Grande and Ponte di Rialto, Venice - September 2017.jpg](https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg) by Martin Falbisoner · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Dublin-Kilmainham-Main-Entrance-1.jpg](https://commons.wikimedia.org/wiki/File:Dublin-Kilmainham-Main-Entrance-1.jpg) by Nol Aders · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [National Taiwan Museum front 20070912.jpg](https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_front_20070912.jpg) by Taiwan Junior · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Forthrailbridgefromsouthqueensferry.jpg](https://commons.wikimedia.org/wiki/File:Forthrailbridgefromsouthqueensferry.jpg) by George Gastin · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [New Tsutenkaku in 201409 003.JPG](https://commons.wikimedia.org/wiki/File:New_Tsutenkaku_in_201409_003.JPG) by Mc681 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [TD Garden.JPG](https://commons.wikimedia.org/wiki/File:TD_Garden.JPG) by Nywalton at English Wikipedia · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Temppeliaukio Church 3.jpg](https://commons.wikimedia.org/wiki/File:Temppeliaukio_Church_3.jpg) by Pertsaboy · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Nationals Park 181.jpg](https://commons.wikimedia.org/wiki/File:Nationals_Park_181.jpg) by Nymfan9 at the English language Wikipedia · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Vista aérea del Estadio Azteca - 2026 - 02.jpg](https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Estadio_Azteca_-_2026_-_02.jpg) by ProtoplasmaKid · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Catacombes de Paris.JPG](https://commons.wikimedia.org/wiki/File:Catacombes_de_Paris.JPG) by Vlastula at English Wikipedia · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Azhar Park.jpg](https://commons.wikimedia.org/wiki/File:Azhar_Park.jpg) by Yasser Nazmi · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Teatro Colón02(js).jpg](https://commons.wikimedia.org/wiki/File:Teatro_Col%C3%B3n02%28js%29.jpg) by Jerzystrzelecki · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Plaza de Armas, Lima, Peru.jpg](https://commons.wikimedia.org/wiki/File:Plaza_de_Armas,_Lima,_Peru.jpg) by Allan Grey · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Hyde Park July 2015-1.jpg](https://commons.wikimedia.org/wiki/File:Hyde_Park_July_2015-1.jpg) by Alvesgaspar · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Main House of Jim Thompson photo Don Ramey Logan.jpg](https://commons.wikimedia.org/wiki/File:Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg) by Photograph by Don Ramey Logan · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Q'enqo.jpg](https://commons.wikimedia.org/wiki/File:Q%27enqo.jpg) by Haakon S. Krohn · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Laugardalsvöllur, Iceland's national football stadium.jpg](https://commons.wikimedia.org/wiki/File:Laugardalsv%C3%B6llur,_Iceland%27s_national_football_stadium.jpg) by Quintin Soloviev · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Trevi Fountain, Rome, Italy 2 - May 2007.jpg](https://commons.wikimedia.org/wiki/File:Trevi_Fountain,_Rome,_Italy_2_-_May_2007.jpg) by Diliff · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Palau Berenguer d'Aguilar.jpg](https://commons.wikimedia.org/wiki/File:Palau_Berenguer_d%27Aguilar.jpg) by Pere López · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Calouste Gulbenkian Museum Exterior 37.jpg](https://commons.wikimedia.org/wiki/File:Calouste_Gulbenkian_Museum_Exterior_37.jpg) by Kent Wang · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [9-11 Memorial and Museum (28815276064).jpg](https://commons.wikimedia.org/wiki/File:9-11_Memorial_and_Museum_%2828815276064%29.jpg) by Paul Sableman · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Singapore Botanic Gardens Palm Valley.jpg](https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens_Palm_Valley.jpg) by Calvin teo · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Plaza de Toros de Las Ventas (Madrid) 03.jpg](https://commons.wikimedia.org/wiki/File:Plaza_de_Toros_de_Las_Ventas_%28Madrid%29_03.jpg) by spettacolopuro · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [California-06241 - In front of museum (20449897948).jpg](https://commons.wikimedia.org/wiki/File:California-06241_-_In_front_of_museum_%2820449897948%29.jpg) by Dennis G. Jarvis · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Lustgarten 1.JPG](https://commons.wikimedia.org/wiki/File:Lustgarten_1.JPG) by Necrophorus (Achim Raschka) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [SkiDubai.JPG](https://commons.wikimedia.org/wiki/File:SkiDubai.JPG) by Frédéric VINEE · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Amsterdam Arena.jpg](https://commons.wikimedia.org/wiki/File:Amsterdam_Arena.jpg) by Florian K. · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Rogers Centre.jpg](https://commons.wikimedia.org/wiki/File:Rogers_Centre.jpg) by Fabian Roudra Baroi · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Science World at TELUS World of Science.jpg](https://commons.wikimedia.org/wiki/File:Science_World_at_TELUS_World_of_Science.jpg) by Differense · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [TakasegawaToSakura.JPG](https://commons.wikimedia.org/wiki/File:TakasegawaToSakura.JPG) by w:ja:User:＋－ · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [HK Mong Kok 666 Nathan Road evening Sept-2012.JPG](https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_666_Nathan_Road_evening_Sept-2012.JPG) by Dsrmemoppra · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [India Delhi Jantar Mantar observatory 1.jpg](https://commons.wikimedia.org/wiki/File:India_Delhi_Jantar_Mantar_observatory_1.jpg) by Alessio · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Ворота Beyazıt .jpg](https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_Beyaz%C4%B1t_.jpg) by Masygreen · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [GR-athen-panathinaiko-stadion.jpg](https://commons.wikimedia.org/wiki/File:GR-athen-panathinaiko-stadion.jpg) by User: Bgabel at wikivoyage shared · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Colorful Selaron Stairs 3.jpg](https://commons.wikimedia.org/wiki/File:Colorful_Selaron_Stairs_3.jpg) by Donatas Dabravolskas · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Fed Square August 2007.jpg](https://commons.wikimedia.org/wiki/File:Fed_Square_August_2007.jpg) by AussieNickuss at en.wikipedia · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Karen Blixen House, Nairobi, Kenya (22288985045).jpg](https://commons.wikimedia.org/wiki/File:Karen_Blixen_House,_Nairobi,_Kenya_%2822288985045%29.jpg) by Rod Waddington · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [MoroccoMarrakech DjemaaElFna..jpg](https://commons.wikimedia.org/wiki/File:MoroccoMarrakech_DjemaaElFna..jpg) by Dániel Csörföly · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Hanoi Opera House, 24 December 2016.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Opera_House,_24_December_2016.jpg) by xiquinhosilva · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Zoo Praha.JPG](https://commons.wikimedia.org/wiki/File:Zoo_Praha.JPG) by Altaipanther · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [13-05-24-wien-RalfR-200.jpg](https://commons.wikimedia.org/wiki/File:13-05-24-wien-RalfR-200.jpg) by Ralf Roletschek · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Budapest, St. Stephen's Basilica C16.jpg](https://commons.wikimedia.org/wiki/File:Budapest,_St._Stephen%27s_Basilica_C16.jpg) by Adam Kliczek · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Ponte Vecchio at dusk 1.JPG](https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_at_dusk_1.JPG) by Martin Falbisoner · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Accademia (Venice).jpg](https://commons.wikimedia.org/wiki/File:Accademia_%28Venice%29.jpg) by Didier Descouens · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Trinity college library.jpg](https://commons.wikimedia.org/wiki/File:Trinity_college_library.jpg) by Patrick Theiner · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [臺灣臺北國家兩廳院 National Theater and National Concert Hall in Taipei, TAIWAN.jpg](https://commons.wikimedia.org/wiki/File:%E8%87%BA%E7%81%A3%E8%87%BA%E5%8C%97%E5%9C%8B%E5%AE%B6%E5%85%A9%E5%BB%B3%E9%99%A2_National_Theater_and_National_Concert_Hall_in_Taipei,_TAIWAN.jpg) by davidreid · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Murrayfield Stadium 2005-05-13.jpg](https://commons.wikimedia.org/wiki/File:Murrayfield_Stadium_2005-05-13.jpg) by Photo taken by Vclaw · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Nakanoshima Museum of Art Osaka.jpg](https://commons.wikimedia.org/wiki/File:Nakanoshima_Museum_of_Art_Osaka.jpg) by Прикли · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Macarthur Park.jpg](https://commons.wikimedia.org/wiki/File:Macarthur_Park.jpg) by Wurzeller at English Wikipedia · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Fenway from Legend's Box.jpg](https://commons.wikimedia.org/wiki/File:Fenway_from_Legend%27s_Box.jpg) by User Jared Vincent on Flickr · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Art museum Ateneum in Kluuvi, Helsinki, Finland, 2014.jpg](https://commons.wikimedia.org/wiki/File:Art_museum_Ateneum_in_Kluuvi,_Helsinki,_Finland,_2014.jpg) by Finnish National Gallery · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [2008-0601-DC-NatlPortGall.jpg](https://commons.wikimedia.org/wiki/File:2008-0601-DC-NatlPortGall.jpg) by Bobak Ha'Eri · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Palacio de Hierro Centro.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Hierro_Centro.jpg) by Keizers · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Accor Stadium - IMG 6191.jpg](https://commons.wikimedia.org/wiki/File:Accor_Stadium_-_IMG_6191.jpg) by 芳蘭 徐芳蘭 · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Kokyo0057.jpg](https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg) by Fg2 · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Champs-Élysées from the Arc de Triomphe.jpg](https://commons.wikimedia.org/wiki/File:Champs-%C3%89lys%C3%A9es_from_the_Arc_de_Triomphe.jpg) by JSquish · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Babelisk Tahrir Square Cairo.jpg](https://commons.wikimedia.org/wiki/File:Babelisk_Tahrir_Square_Cairo.jpg) by Waelmansoory · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Artscape Theatre Centre (28522803654).jpg](https://commons.wikimedia.org/wiki/File:Artscape_Theatre_Centre_%2828522803654%29.jpg) by Adamina · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Museo Nacional de Bellas Artes (Buenos Aires) 10209.jpg](https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Bellas_Artes_%28Buenos_Aires%29_10209.jpg) by Brian Barbutti · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Campo de marte.jpg](https://commons.wikimedia.org/wiki/File:Campo_de_marte.jpg) by Jorgito03 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Galería Nacional, Londres, Inglaterra, 2014-08-07, DD 036.JPG](https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG) by Diego Delso · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [RajInfront.jpg](https://commons.wikimedia.org/wiki/File:RajInfront.jpg) by Mynameisfootlong · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Nationalmuseum 20120919 2.jpg](https://commons.wikimedia.org/wiki/File:Nationalmuseum_20120919_2.jpg) by Helmut Seger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Villa Borghese - entrata 2669.JPG](https://commons.wikimedia.org/wiki/File:Villa_Borghese_-_entrata_2669.JPG) by user:Lalupa · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Front of Mercat de Boqueria.jpg](https://commons.wikimedia.org/wiki/File:Front_of_Mercat_de_Boqueria.jpg) by Thingstodoinbarcelona · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Vasco da Gama Bridge 03.JPG](https://commons.wikimedia.org/wiki/File:Vasco_da_Gama_Bridge_03.JPG) by Osvaldo Gago (OsvaldoGago) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Royal Palace (2).jpg](https://commons.wikimedia.org/wiki/File:Royal_Palace_%282%29.jpg) by Eric Titcombe · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [City Lights outside.jpg](https://commons.wikimedia.org/wiki/File:City_Lights_outside.jpg) by Gianpiero Actis · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Berlin-Charlottenburg Theater des Westens 05-2014.jpg](https://commons.wikimedia.org/wiki/File:Berlin-Charlottenburg_Theater_des_Westens_05-2014.jpg) by A.Savin · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Burj Al Arab and Jumeirah Beach (9601659067).jpg](https://commons.wikimedia.org/wiki/File:Burj_Al_Arab_and_Jumeirah_Beach_%289601659067%29.jpg) by Yacine Hary · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Koninklijk Paleis Amsterdam.jpg](https://commons.wikimedia.org/wiki/File:Koninklijk_Paleis_Amsterdam.jpg) by Robert Scarth · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Day243highparkp.jpg](https://commons.wikimedia.org/wiki/File:Day243highparkp.jpg) by Chensiyuan · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Millennium Gate, Vancouver's Chinatown National Historic Site of Canada, WLM2012.jpg](https://commons.wikimedia.org/wiki/File:Millennium_Gate,_Vancouver%27s_Chinatown_National_Historic_Site_of_Canada,_WLM2012.jpg) by MRDXII · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [京都国際マンガミュージアム.jpg](https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0.jpg) by 珈琲ルンバ · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [WKCD M+, 2021.11.jpg](https://commons.wikimedia.org/wiki/File:WKCD_M%2B,_2021.11.jpg) by Lord Jaraxxus · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Karol Bagh, 2008 (6).JPG](https://commons.wikimedia.org/wiki/File:Karol_Bagh,_2008_%286%29.JPG) by Bahnfrend · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Istanbularcheology.jpg](https://commons.wikimedia.org/wiki/File:Istanbularcheology.jpg) by Metuboy · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Theatre of Dionysus 1.jpg](https://commons.wikimedia.org/wiki/File:Theatre_of_Dionysus_1.jpg) by Rrburke · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Floresta da Tijuca 60.jpg](https://commons.wikimedia.org/wiki/File:Floresta_da_Tijuca_60.jpg) by Halley Pacheco de Oliveira · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Auss Queen Victoria Market.jpg](https://commons.wikimedia.org/wiki/File:Auss_Queen_Victoria_Market.jpg) by AussQVMarks · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Jamia Mosque (Nairobi), 2025 (05).jpg](https://commons.wikimedia.org/wiki/File:Jamia_Mosque_%28Nairobi%29,_2025_%2805%29.jpg) by Bahnfrend · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Stade de marrakech.jpg](https://commons.wikimedia.org/wiki/File:Stade_de_marrakech.jpg) by Nilgro · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Ho Chi Minh museum, Hanoi 2.jpg](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_museum,_Hanoi_2.jpg) by Aaron from san francisco, United States · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Clementinum baroque library 7.jpg](https://commons.wikimedia.org/wiki/File:Clementinum_baroque_library_7.jpg) by Skot · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Cafe central wien vienna philipp von ostau.jpg](https://commons.wikimedia.org/wiki/File:Cafe_central_wien_vienna_philipp_von_ostau.jpg) by Philipp von Ostau · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Budapest - Központi Vásárcsarnok (2).jpg](https://commons.wikimedia.org/wiki/File:Budapest_-_K%C3%B6zponti_V%C3%A1s%C3%A1rcsarnok_%282%29.jpg) by Fred Romero from Paris, France · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Piazza San Marco (Venice) at night-msu-2021-6449-.jpg](https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_%28Venice%29_at_night-msu-2021-6449-.jpg) by Matthias Süßen · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Deer by papal cross.jpg](https://commons.wikimedia.org/wiki/File:Deer_by_papal_cross.jpg) by self · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Daan Park Ecological Pool West Zone.jpg](https://commons.wikimedia.org/wiki/File:Daan_Park_Ecological_Pool_West_Zone.jpg) by 玄史生 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Scottish National Gallery - aerial - 2025-04-19 01.jpg](https://commons.wikimedia.org/wiki/File:Scottish_National_Gallery_-_aerial_-_2025-04-19_01.jpg) by 瑞丽江的河水 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Harry Potter and the Forbidden Journey USJ.JPG](https://commons.wikimedia.org/wiki/File:Harry_Potter_and_the_Forbidden_Journey_USJ.JPG) by Freddo · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Dodger Stadium.jpg](https://commons.wikimedia.org/wiki/File:Dodger_Stadium.jpg) by Frederick Dennstedt from los angeles, usa · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [MFABoston1.jpg](https://commons.wikimedia.org/wiki/File:MFABoston1.jpg) by Martin~jawiki at Japanese Wikipedia · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Helsinki Olympic Stadium in Taka-Töölö, Helsinki, Finland, 2026 July.jpg](https://commons.wikimedia.org/wiki/File:Helsinki_Olympic_Stadium_in_Taka-T%C3%B6%C3%B6l%C3%B6,_Helsinki,_Finland,_2026_July.jpg) by Simo Räsänen · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Verizon Center wide.jpg](https://commons.wikimedia.org/wiki/File:Verizon_Center_wide.jpg) by Cliff from Arlington, VA (Outside Washington DC), USA · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Recinto Templo Mayor.JPG](https://commons.wikimedia.org/wiki/File:Recinto_Templo_Mayor.JPG) by BekaHari · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [2018 Tsukiji fish market.jpg](https://commons.wikimedia.org/wiki/File:2018_Tsukiji_fish_market.jpg) by Kakidai · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Grand Egyptian Museum.jpg](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum.jpg) by Mohamed abdelzaher · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Cafe Tortoni BA.jpg](https://commons.wikimedia.org/wiki/File:Cafe_Tortoni_BA.jpg) by User:Sking · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Fachada principal de la Catedral de Lima.jpg](https://commons.wikimedia.org/wiki/File:Fachada_principal_de_la_Catedral_de_Lima.jpg) by Wasiwatana · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Reykjavík Botanic Garden 2014-08-02.jpg](https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_Botanic_Garden_2014-08-02.jpg) by Szilas · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [BathsOfCaracalla.jpg](https://commons.wikimedia.org/wiki/File:BathsOfCaracalla.jpg) by David Edgar · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [La rambla.jpg](https://commons.wikimedia.org/wiki/File:La_rambla.jpg) by Stefano Mortellaro from Catania, Italy · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [MNAA.jpg](https://commons.wikimedia.org/wiki/File:MNAA.jpg) by Fulviusbsas · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Mercado de San Miguel (Madrid) 06.jpg](https://commons.wikimedia.org/wiki/File:Mercado_de_San_Miguel_%28Madrid%29_06.jpg) by Daniel Dionne · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [The Oracle, Reading, car park.jpg](https://commons.wikimedia.org/wiki/File:The_Oracle,_Reading,_car_park.jpg) by Ben Sutherland from Forest Hill, London, European Union · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Bijlmerramp2 without link.jpg](https://commons.wikimedia.org/wiki/File:Bijlmerramp2_without_link.jpg) by Jos Wiersema. The original uploader was Maaike98 at Dutch Wikipedia., modified by Simeon87. · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Toronto Eaton Centre 2021.jpg](https://commons.wikimedia.org/wiki/File:Toronto_Eaton_Centre_2021.jpg) by Canmenwalker · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Rogers Arena (Vancouver).jpg](https://commons.wikimedia.org/wiki/File:Rogers_Arena_%28Vancouver%29.jpg) by Quintin Soloviev · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Chung king mansions 2012.jpg](https://commons.wikimedia.org/wiki/File:Chung_king_mansions_2012.jpg) by LG4761 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [View of the Acropolis Museum from the Acropolis in Athens.jpg](https://commons.wikimedia.org/wiki/File:View_of_the_Acropolis_Museum_from_the_Acropolis_in_Athens.jpg) by Yair-haklai · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Palácio do Catete - Museu da República.jpg](https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Catete_-_Museu_da_Rep%C3%BAblica.jpg) by Halley Pacheco de Oliveira · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Old Melbourne Gaol - Melbourne (76468479).jpg](https://commons.wikimedia.org/wiki/File:Old_Melbourne_Gaol_-_Melbourne_%2876468479%29.jpg) by Charlie Brewer from Sydney, Australia · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Karura Forest, Nairobi (53550853911).jpg](https://commons.wikimedia.org/wiki/File:Karura_Forest,_Nairobi_%2853550853911%29.jpg) by Ninara · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Bahia Palace Marrakech Back Courtyard LL.JPG](https://commons.wikimedia.org/wiki/File:Bahia_Palace_Marrakech_Back_Courtyard_LL.JPG) by Lionel Leo · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Dong Xuan market.jpg](https://commons.wikimedia.org/wiki/File:Dong_Xuan_market.jpg) by Juliana Ng from Singapore · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Vajdahunyad Castle, 2011 Budapešť 0140.jpg](https://commons.wikimedia.org/wiki/File:Vajdahunyad_Castle,_2011_Budape%C5%A1%C5%A5_0140.jpg) by Dezidor · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [Teatro La Fenice (Venice) - Facade.jpg](https://commons.wikimedia.org/wiki/File:Teatro_La_Fenice_%28Venice%29_-_Facade.jpg) by Didier Descouens · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Abbey Theatre exterior.jpg](https://commons.wikimedia.org/wiki/File:Abbey_Theatre_exterior.jpg) by Flickr user bjaglin · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [East Entrance of Raohe Street Night Market 20060118 night.jpg](https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg) by Fauzty · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [St Giles' Cathedral - aerial - 2025-04-19 04.jpg](https://commons.wikimedia.org/wiki/File:St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg) by 瑞丽江的河水 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Takashimaya Nihonbashi Store 2010.jpg](https://commons.wikimedia.org/wiki/File:Takashimaya_Nihonbashi_Store_2010.jpg) by Wiiii · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Quincy Market panoramic.jpg](https://commons.wikimedia.org/wiki/File:Quincy_Market_panoramic.jpg) by LGagnon · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Kiasmamodernartmuseum.JPG](https://commons.wikimedia.org/wiki/File:Kiasmamodernartmuseum.JPG) by Paasikivi · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Mexico - Museo de antropologia - Chaton.JPG](https://commons.wikimedia.org/wiki/File:Mexico_-_Museo_de_antropologia_-_Chaton.JPG) by Éclusette · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- [AustralianMuseum.jpg](https://commons.wikimedia.org/wiki/File:AustralianMuseum.jpg) by J Bar at the English-language Wikipedia · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Egypt.Giza.Sphinx.02.jpg](https://commons.wikimedia.org/wiki/File:Egypt.Giza.Sphinx.02.jpg) by Most likely Hamish2k, the first uploader · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Inauguración Fachada MALI HM 7198 F.jpg](https://commons.wikimedia.org/wiki/File:Inauguraci%C3%B3n_Fachada_MALI_HM_7198_F.jpg) by UE en Perú · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Iceland-Reykjavik-National-Theatre-1.jpg](https://commons.wikimedia.org/wiki/File:Iceland-Reykjavik-National-Theatre-1.jpg) by Guðmundur D. Haraldsson · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Chapelle sixtine2.jpg](https://commons.wikimedia.org/wiki/File:Chapelle_sixtine2.jpg) by Antoine Taveneaux · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Gaudí - Casa Vicens.JPG](https://commons.wikimedia.org/wiki/File:Gaud%C3%AD_-_Casa_Vicens.JPG) by Canaan · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Wanda-Metropolitano.jpg](https://commons.wikimedia.org/wiki/File:Wanda-Metropolitano.jpg) by Fernandopascullo · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Theater carre.jpg](https://commons.wikimedia.org/wiki/File:Theater_carre.jpg) by S Sepp · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Art Gallery of Ontario entrance.jpg](https://commons.wikimedia.org/wiki/File:Art_Gallery_of_Ontario_entrance.jpg) by Owen Byrne from Ottawa, Canada · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Wintry Gastown.jpg](https://commons.wikimedia.org/wiki/File:Wintry_Gastown.jpg) by Jennie Robinson · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [20140410 60 Athens National Gardens (13824726745).jpg](https://commons.wikimedia.org/wiki/File:20140410_60_Athens_National_Gardens_%2813824726745%29.jpg) by Sjaak Kempe from Groningen, The Netherlands · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Chadstone Shopping Centre aerial perspective facing south.jpg](https://commons.wikimedia.org/wiki/File:Chadstone_Shopping_Centre_aerial_perspective_facing_south.jpg) by Bob Tan · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- [Museo de Marrakech 06.JPG](https://commons.wikimedia.org/wiki/File:Museo_de_Marrakech_06.JPG) by Yastay · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Main Gate - Citadel of Hanoi.jpg](https://commons.wikimedia.org/wiki/File:Main_Gate_-_Citadel_of_Hanoi.jpg) by Grenouille vert · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Stadionul Albert Florian din Budapesta1.jpg](https://commons.wikimedia.org/wiki/File:Stadionul_Albert_Florian_din_Budapesta1.jpg) by Cezar Suceveanu · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Pal Venier dei Leone.jpg](https://commons.wikimedia.org/wiki/File:Pal_Venier_dei_Leone.jpg) by Abxbay · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [National Museum of Ireland.jpg](https://commons.wikimedia.org/wiki/File:National_Museum_of_Ireland.jpg) by Photograph by Mike Peel (www.mikepeel.net). · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Taipei Municipal Stadium 20150616.jpg](https://commons.wikimedia.org/wiki/File:Taipei_Municipal_Stadium_20150616.jpg) by Eric850130 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Stanleycrane.JPG](https://commons.wikimedia.org/wiki/File:Stanleycrane.JPG) by Rafboy15 · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Tsurumi-ryokuchi3-R.jpg](https://commons.wikimedia.org/wiki/File:Tsurumi-ryokuchi3-R.jpg) by Oilstreet (talk) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Statue of Johan Ludvig Runeberg in Helsinki - DSC03903.JPG](https://commons.wikimedia.org/wiki/File:Statue_of_Johan_Ludvig_Runeberg_in_Helsinki_-_DSC03903.JPG) by Daderot · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [Casa de los azulejos.jpg](https://commons.wikimedia.org/wiki/File:Casa_de_los_azulejos.jpg) by veronica&#95;v · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [Mount Lycabettus from the Areopagus on June 7, 2020.jpg](https://commons.wikimedia.org/wiki/File:Mount_Lycabettus_from_the_Areopagus_on_June_7,_2020.jpg) by George E. Koronaios · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Jardins de la Ménara.jpg](https://commons.wikimedia.org/wiki/File:Jardins_de_la_M%C3%A9nara.jpg) by Bernard Gagnon · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Bảo tàng Lịch sử Quân sự Việt Nam, 12-01-2025.jpg](https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_L%E1%BB%8Bch_s%E1%BB%AD_Qu%C3%A2n_s%E1%BB%B1_Vi%E1%BB%87t_Nam,_12-01-2025.jpg) by The Hanoian · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Royal Canal Westmeath.jpg](https://commons.wikimedia.org/wiki/File:Royal_Canal_Westmeath.jpg) by Silverblaster · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [臺北市政府舊址（原建成小學校）.jpg](https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E8%88%8A%E5%9D%80%EF%BC%88%E5%8E%9F%E5%BB%BA%E6%88%90%E5%B0%8F%E5%AD%B8%E6%A0%A1%EF%BC%89.jpg) by 寺人孟子 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [The Museum of Oriental Ceramics, Osaka 20250831.jpg](https://commons.wikimedia.org/wiki/File:The_Museum_of_Oriental_Ceramics,_Osaka_20250831.jpg) by 掬茶 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Antiguo Mercado de Helsinki, Finlandia, 2012-08-14, DD 01.JPG](https://commons.wikimedia.org/wiki/File:Antiguo_Mercado_de_Helsinki,_Finlandia,_2012-08-14,_DD_01.JPG) by Diego Delso · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
 
 </details>
