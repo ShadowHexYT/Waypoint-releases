@@ -10,7 +10,9 @@ On Windows x64, open **Apps > Waypoint** in FrozenKingdom or OneStop. You can al
 
 ## Try Las Vegas
 
-Open **My trips > Explore the sample**. Saturday puts karting at Grand Prix Plaza, M&M’s Las Vegas, dinner at Best Friend, and the Bellagio fountains on one map. Open a stop for directions, visit details, or its website. The sample times and dollar amounts are illustrative. Karting and tickets to the [Las Vegas Grand Prix](https://www.f1lasvegasgp.com/faqs/) are separate experiences. For race weekend, confirm [the Formula 1 schedule](https://www.formula1.com/en/racing/2027/las-vegas) and your ticketed entrance.
+Open **Vegas simulator > Start the simulator** from the sidebar or **My trips**. Begin at 12:40 PM on Saturday, March 13, 2027. In **Travel Mode**, choose **I’m here** to record a test visit, then add a photo. Select the gold simulator clock to run late, jump ahead, or reset. Test changes, check-ins, and pictures stay in memory. Exit to discard them. Real location, account connections, reminders, and exports are disabled for the simulator.
+
+For a sample you can keep, choose **My trips > Save a sample trip**. Saturday puts karting at Grand Prix Plaza, M&M’s Las Vegas, dinner at Best Friend, and the Bellagio fountains on one map. Open a stop for directions, visit details, or its website. The sample times and dollar amounts are illustrative. Karting and tickets to the [Las Vegas Grand Prix](https://www.f1lasvegasgp.com/faqs/) are separate experiences. For race weekend, confirm [the Formula 1 schedule](https://www.formula1.com/en/racing/2027/las-vegas) and your ticketed entrance.
 
 ## Plan a trip
 
@@ -19,21 +21,41 @@ Open **My trips > Explore the sample**. Saturday puts karting at Grand Prix Plaz
 - Open **Adjust route** to compare an order that keeps locked times. Dashed paths and transit times are estimates. You can request street routes for walking and driving or open turn-by-turn directions in Maps.
 - **Calendar** shows scheduled stops and a month of trip days and visits. **Flights & stays** covers flights, hotels, and event tickets. Compare prices if your server has provider access, or use the provider links. Enter estimates or booked costs in **Trip budget**. Totals stay separated by currency. Waypoint does not purchase reservations or collect payment details.
 
+### Change a plan
+
+Set a hotel and choose essential, preferred, or optional stops. **Adjust day** previews a delayed schedule before changing anything. Review stops that would move to another day or back to saved ideas. Use **Undo** on that day before making further changes. Check opening hours with the venue, especially around holidays. **Weather** uses a short-range forecast when available. Saved indoor ideas can replace an outdoor stop if they fit.
+
+**Travel Mode** shows the next stop and free time. Allow local position estimates while this screen is visible, or use a starting point such as your hotel or last visit. An estimate can be off when roads, traffic, entrances, or walking paths differ. **Directions** opens your maps app. Skipping a stop leaves the reservation intact.
+
+## Keep travel documents handy
+
+In **Trip organizer**, paste a confirmation or choose a saved email, text file, calendar file, or text-based PDF. Review the date and time zone, especially for flights. Attach a pass, ticket image, or PDF to the private reservation. The organizer, confirmation codes, packing list, and original attachments stay on this device. **Add a locked stop** shows which details will go on the itinerary. Canceling a reservation still requires contacting the provider.
+
+Use **Packing list > Update for weather** for forecast suggestions, or add your own items offline. The currency converter supports manual rates and saves the last reference rate. Export a printable itinerary for offline use or a calendar file for import. Calendar copies won’t follow subsequent changes. Alerts include the estimated travel time and your chosen buffer. Keep Waypoint open for its own Windows alerts.
+
 ## Keep a photo journal
 
 Choose **Visited** at a stop or **My journal > Log visit** for anywhere you’ve been. When adding a stop you can open the journal editor immediately afterward. Include a date, optional time, rating, note, and up to 12 photos. Choose one as the cover. On Windows, drop files, paste, or browse. Waypoint keeps resized JPEG copies, so keep your originals.
 
 Manual check-ins are the default. In **Settings > Visits**, you can turn on nearby prompts or automatic check-ins for scheduled places on the selected trip. Location matching happens on the device. In Windows, keep Waypoint open and visible. Review automatic visits in the journal. Closely spaced venues and poor location accuracy can lead to missed or incorrect check-ins.
 
+**Scrapbook** includes an offline world map, photo timeline, favorites, and personal place rankings. The mileage estimate connects successive mapped visits within a trip and same-day visits outside trips. Photo date and location detection is optional and happens on your device. A downloaded HTML recap is a separate copy. Check the selected photos and captions before sharing it.
+
 ## Plan with friends
 
 A server is optional. There is no default hosted account. Open **Travelers** to connect to an HTTPS Waypoint server you trust. Enable sync for a trip and share a one-use invitation that expires after 24 hours. Invited editors can change the itinerary, wish list, shared notes, and costs.
+
+Use the updated server for **Travelers**. Vote on saved places, split a bill equally or enter exact shares, and record a settlement in the same currency. A side plan can replace flexible stops with one activity per traveler per day, with a stop where everyone meets again. Travel Mode and the trip schedule show your personal route.
+
+**Live location** is a separate opt-in during the trip. Share only while its panel is open and visible, for at most 15 minutes. Closing it or leaving the app stops updates. If the stop request can’t get through, the latest pin expires on the server after at most 45 seconds. Existing grants end when another person joins.
 
 Your personal visits, ratings, and photos remain separate. **Share** makes a post containing the place, date, your display name, and only the items you select. Editing or deleting a private entry leaves that post unchanged. You can remove the post in **Travelers**. **Sync my private journal** is a separate opt-in for your account. The server operator controls its storage. Only use a trusted host.
 
 Offline copies stay on the device after sign-out or leaving a trip. Keep the device account private. Back up important memories before removing an app or clearing its storage.
 
 ## Data sources
+
+The offline atlas uses [Natural Earth](https://www.naturalearthdata.com/) boundaries. Weather checks send the approximate destination and time zone to [Open-Meteo](https://open-meteo.com/en/docs). Rate lookups send the currency pair to [Frankfurter](https://frankfurter.dev/). Both are optional.
 
 Location search uses [Open-Meteo](https://open-meteo.com/en/docs/geocoding-api), GeoNames, [Photon](https://github.com/komoot/photon), and [Overpass](https://wiki.openstreetmap.org/wiki/Overpass_API). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the ODbL. Maps use [OpenFreeMap](https://openfreemap.org/), OpenMapTiles, and MapLibre. Requested street routes use [Valhalla](https://github.com/valhalla/valhalla). These online services receive search terms, requested map areas, or the stop coordinates needed for a route. Service coverage and availability vary.
 
