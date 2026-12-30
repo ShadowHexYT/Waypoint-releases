@@ -3,7 +3,7 @@
   "id": "waypoint",
   "name": "Waypoint",
   "type": "app",
-  "description": "Turn a destination and trip length into a daily itinerary. Get ideas based on your picks and keep a private photo journal along the way.",
+  "description": "Build a daily travel schedule from a destination and trip length. Read place guides, see travel and free time, and keep a private photo journal.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
