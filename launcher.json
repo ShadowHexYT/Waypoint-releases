@@ -3,7 +3,7 @@
   "id": "waypoint",
   "name": "Waypoint",
   "type": "app",
-  "description": "See your day on a map, find stops that fit, and catch tight connections before you go. Save memories in a private photo journal.",
+  "description": "Turn a destination and trip length into a daily itinerary. Get ideas based on your picks and keep a private photo journal along the way.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
