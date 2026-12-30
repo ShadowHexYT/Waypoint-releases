@@ -12,6 +12,8 @@ On Windows x64, open **Apps > Waypoint** in FrozenKingdom or OneStop. You can al
 
 **Quick setup** appears once on each device, including when you update from an earlier version. Enter a name, home airport, currency, and distance unit if you like. **Show me around** saves your choices and highlights the controls. **Skip setup** leaves your current defaults alone. You can reopen setup or replay the tour from **Getting started**.
 
+Choose **Settings > Appearance** to use Dark or Light throughout Waypoint. The old Original page colors setting now uses Dark. Your explicit Light or Dark choice stays in place.
+
 **My trips** opens first. Select a day to see its numbered stops and map together. Choose **Open itinerary** for directions, check-ins, and route changes. Use **Switch trip** to choose a different trip, plan a new one, or join your friends.
 
 On iPhone, **Trip** returns to this overview. The other tabs are **Calendar**, **Explore**, **Journal**, and **More**. On Windows, the checklist tracks your first trip, stop, and visit. Once complete, it stays available under **Getting started**.
@@ -29,7 +31,7 @@ For a sample you can keep, choose **My trips > Save a sample trip**. Saturday pu
 ## Plan a trip
 
 1. Choose **Plan a trip**. Try “Lisbon for a week with art and seafood” or just enter a destination. Choose a match if several places share a name. Check the trip length and add a start date if you have one. Otherwise the plan starts today in the destination’s time zone.
-2. Choose **Build itinerary**. You can use the entire draft without picking a single place. To personalize it, select a place to keep it in the plan and see related ideas. Select a different pick to change the suggestions. Use **More ideas** to browse or **Find a place** to add a specific stop.
+2. Choose **Build itinerary**. You can use the entire draft without picking a single place. Choose **Read guide** to learn about a place without changing your plan. Use **Keep** or **Add to trip** to include it and see related ideas. Select a different pick to change the suggestions. Use **More ideas** to browse or **Find a place** to add a specific stop.
 3. Review the itinerary next to the suggestions. On iPhone, switch between **See itinerary** and **See ideas**. Open **Week** or **All days** to see the whole trip. Pick a day to view the map, move or swap a stop, or **Try another plan for this day**. A new day plan keeps your picks, edits, and existing stops. Use **Undo** to reverse a change. Choose **Save trip** when you’re ready.
 4. Use **Trip details** (**Edit** on iPhone after building) to adjust dates, arrival and departure hours, hotel, budget, or planning mode. You can also choose **Ask me about each stop** or **I’ll plan it myself**.
 5. To fill an empty trip, open it and choose **Build itinerary**. For an existing schedule, use **Edit trip > Fill open time**. Existing stops keep their times. Unscheduled picks stay in **Discover > More filters and planning tools > Saved ideas**.
@@ -39,6 +41,9 @@ After an edit, wait for **Draft saved**. If you close the planner, choose **Resu
 Guide coverage varies by destination. If there aren’t enough places to fill the days, Waypoint shows the gaps. With online services enabled, it can look for more nearby places. You can also add your own. The app estimates popularity from travel guides and public interest in a place. Your picks, favorites, and past ratings help rank suggestions on this device. A shared trip includes its saved stops and wish list. Check opening hours, travel times, and reservations before you leave.
 
 ### Follow the itinerary
+
+- **Itinerary** shows the day’s local start and end times. Each transfer assumes you leave when the preceding stop ends. Free time is the remaining gap after estimated travel. A short transfer is flagged. Choose a stop to read its guide on the right on Windows or below the selected stop on iPhone. Use **Route map** for the map and **Show schedule** to return. Venue hours are separate from your visit.
+- **Calendar** compares days and opens the same stop details. Use **Itinerary** to return to the selected day. **Travel Mode** focuses on the upcoming visit and directions.
 
 - Use **Discover** to search the guide, bookmark a place, or add an idea at its suggested time. **Fit my day** filters out stops that leave too little time for travel. The filter button opens your saved ideas, visit history filters, and one-at-a-time review. Check venue hours, accessibility, and reservations with each provider.
 - Choose **Trip checks** under the trip name to review short transfers, listed opening hours, event dates, reservations, or a budget overrun. When a single move can resolve a timing issue, **Review adjustment** shows both times. **Apply adjustment** changes only that flexible stop. These checks use saved information and travel estimates. They do not monitor live delays.
@@ -84,7 +89,7 @@ Offline copies stay on the device after sign-out or leaving a trip. Keep the dev
 
 The city index adapts [GeoNames](https://www.geonames.org/export/) place names, administrative areas, coordinates, and time zones under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It covers 238,200 cities and towns across 246 country and territory codes. The offline guides add 8,452 searchable destinations, including islands and national parks, and 261,917 named listings. These counts describe the data, and some locations overlap.
 
-The guides adapt [English Wikivoyage contributors’ listings](https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Waypoint selects named locations, rounds coordinates, groups related guides, and extracts categories, themes, and simple weekly hours when available. The adapted guide data carries the same CC BY-SA 4.0 license. Open a Wikivoyage listing in Discover for its source and page history.
+The guides adapt [English Wikivoyage contributors’ listings](https://en.wikivoyage.org/wiki/Wikivoyage:Copyleft) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Waypoint selects named locations, rounds coordinates, groups related guides, and extracts categories, themes, and simple weekly hours when available. The app includes 191,683 shortened plain-text guide excerpts. Waypoint removes wiki formatting and selects portions of the source listings. Open the Wikivoyage source on a place to see its revision and contributor history. Excerpts reflect a guide snapshot and can be incomplete or outdated. The adapted guide data carries the same CC BY-SA 4.0 license. Open a Wikivoyage listing in Discover for its source and page history.
 
 Data by Audiala — [audiala.com](https://audiala.com/). Waypoint selects and categorizes 23,210 landmarks from [Audiala Places](https://github.com/audiala/open-data) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), matching them to nearby guide listings where possible. [QRank](https://qrank.toolforge.org/) provides public-domain Wikimedia page-view data. Waypoint groups those counts into ranges to help surface landmarks. These estimates do not measure visitor numbers or live reviews.
 
